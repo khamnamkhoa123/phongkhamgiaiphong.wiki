@@ -1,4 +1,4 @@
-Hỏi: Chào bác sĩ [http://namkhoa115.net/phong-kham-da-khoa-168-ngoc-hoi-co-uy-tin-khong/](phòng khám đa khoa 168 ngọc hồi hà nội). Cháu năm nay 23 tuổi, cách đây 1 tuần cháu có đi khám tại bệnh viện tuyến huyện và được các bác sĩ kết luận cháu bị [http://namkhoa115.net/yeu-sinh-ly/](yếu sinh lý). Hiện cháu vẫn chưa lập gia đình và cháu rất lo lắng vì sợ rằng bệnh này sẽ ảnh hưởng lớn đến sức khỏe sinh sản của cháu. Bác sĩ cho cháu hỏi Phòng khám nào chữa yếu sinh lý uy tín tại Hà Nội? Mong sớm nhận được câu trả lời của bác sĩ. (Lê Hoàng, Phú Thọ).
+Hỏi: Chào bác sĩ [phòng khám đa khoa 168 ngọc hồi hà nội](http://namkhoa115.net/phong-kham-da-khoa-168-ngoc-hoi-co-uy-tin-khong/). Cháu năm nay 23 tuổi, cách đây 1 tuần cháu có đi khám tại bệnh viện tuyến huyện và được các bác sĩ kết luận cháu bị [yếu sinh lý](http://namkhoa115.net/yeu-sinh-ly/). Hiện cháu vẫn chưa lập gia đình và cháu rất lo lắng vì sợ rằng bệnh này sẽ ảnh hưởng lớn đến sức khỏe sinh sản của cháu. Bác sĩ cho cháu hỏi Phòng khám nào chữa yếu sinh lý uy tín tại Hà Nội? Mong sớm nhận được câu trả lời của bác sĩ. (Lê Hoàng, Phú Thọ).
 
 
 Trả lời: Chào bạn Hoàng. Cảm ơn bạn đã tin tưởng phòng khám đa khoa 168 và gửi câu hỏi về cho chúng tôi. Câu hỏi của bạn chúng tôi xin được trả lời như sau.
@@ -16,7 +16,7 @@ Rối loạn xuất tinh: Thường thì khi người đàn ông quan hệ sẽ 
 Rối loạn cương dương: Hiện tượng không đạt khoái cảm, không gây cương cứng hoặc cương cứng ít ở dương vật của những người có sinh lý yếu lâu ngày sẽ khiến cho người đó bị rối loạn cương dương.
 
 
-Gây vô sinh: Đây là tác hại nguy hiểm nhất của căn bệnh này. Yếu sinh lý làm cho nam giới [http://namkhoa115.net/xuat-tinh-som/](xuất tinh sớm) trong khi giao hợp. Điều này không những làm cho nữ giới không đạt được khoái cảm, mà khả năng hoạt bát của tinh trùng cũng bị giảm, và cuối cùng là làm cho nam giới bị vô sinh.
+Gây vô sinh: Đây là tác hại nguy hiểm nhất của căn bệnh này. Yếu sinh lý làm cho nam giới [xuất tinh sớm](http://namkhoa115.net/xuat-tinh-som/) trong khi giao hợp. Điều này không những làm cho nữ giới không đạt được khoái cảm, mà khả năng hoạt bát của tinh trùng cũng bị giảm, và cuối cùng là làm cho nam giới bị vô sinh.
 
 
 Phòng khám chữa yếu sinh lý uy tín tại Hà Nội
