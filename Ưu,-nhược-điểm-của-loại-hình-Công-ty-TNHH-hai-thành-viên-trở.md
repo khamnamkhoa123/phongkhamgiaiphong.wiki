@@ -1,4 +1,4 @@
-Bạn có ý định [http://luattritam.com.vn/tu-van-thanh-lap-cong-ty/tu-van-thanh-lap-cong-ty-tnhh-hai-thanh-vien-tro-len.htm](thành lập công ty tnhh hai thành viên), nhưng bạn chưa có nhiều kiến thức và hiểu biết về loại hình công ty này. Hãy tới với Luật Trí Tâm tại đây bạn sẽ được các chuyên gia giới thiệu chi tiết và tư vấn về thủ tục hồ sơ giấy tờ để thành lập loại hình doanh nghiệp này. Sau đây Luật Trí Tâm sẽ giới thịệu ưu và nhược điểm của loại hình này cho các bạn nắm bắt được.
+Bạn có ý định **[thành lập công ty tnhh hai thành viên](http://luattritam.com.vn/tu-van-thanh-lap-cong-ty/tu-van-thanh-lap-cong-ty-tnhh-hai-thanh-vien-tro-len.htm)**, nhưng bạn chưa có nhiều kiến thức và hiểu biết về loại hình công ty này. Hãy tới với Luật Trí Tâm tại đây bạn sẽ được các chuyên gia giới thiệu chi tiết và tư vấn về thủ tục hồ sơ giấy tờ để thành lập loại hình doanh nghiệp này. Sau đây Luật Trí Tâm sẽ giới thịệu ưu và nhược điểm của loại hình này cho các bạn nắm bắt được.
 
 **Tìm hiểu thêm về việc [thành lập công ty tnhh một thành viên](http://luattritam.com.vn/tu-van-thanh-lap-cong-ty/tu-van-thanh-lap-cong-ty-tnhh-mot-thanh-vien.htm).**
 
