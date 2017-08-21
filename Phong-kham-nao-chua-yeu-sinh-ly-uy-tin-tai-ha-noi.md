@@ -18,7 +18,7 @@ Phòng khám chữa yếu sinh lý uy tín tại Hà Nội
 
 Với nhiều ca điều trị đã áp dụng phương pháp này cho thấy điều trị hiện tượng rối loạn chức năng sinh lý hiệu quả đạt 97%, những bệnh nhân hoàn toàn hồi phục đạt tỉ lệ từ 89% trở lên. Chính vì hiệu quả của phương pháp này nên nó đã trở thành lựa chọn hàng đầu của đấng mày rau cho việc điều trị yếu sinh lý.
 
-Bạn Hoàng thân mến, hiện tại bạn đang còn rất trẻ và chưa kết hôn nên việc điều trị bệnh càng sớm càng tốt. Đối với căn bệnh yếu sinh lý bạn có thể đến [Phòng khám đa khoa giải phóng Hà Nội](http://khamnamkhoahanoi.com/gioi-thieu-phong-kham-da-khoa-giai-phong-ha-noi) tại địa chỉ km 12 Ngọc hồi, thành trì, hà nội để được các chuyên gia giỏi trực tiếp thăm khám và điều trị bệnh cho bạn.
+Bạn Hoàng thân mến, hiện tại bạn đang còn rất trẻ và chưa kết hôn nên việc điều trị bệnh càng sớm càng tốt. Đối với căn bệnh yếu sinh lý bạn có thể đến [Phòng khám đa khoa giải phóng Hà Nội](http://khamnamkhoahanoi.com/gioi-thieu-phong-kham-da-khoa-giai-phong-ha-noi) tại địa chỉ 709 - giải phóng - hoàng mai - hà nội để được các chuyên gia giỏi trực tiếp thăm khám và điều trị bệnh cho bạn.
 
 Đến với Phòng khám bạn có thể hoàn toàn yên tâm trao gửi niềm tin nơi chúng tôi. Đội ngũ bác sĩ của phòng khám điều là những người có nhiều năm kinh nghiệm, có trình độ đại học và sau đại học luôn sẵn sàng phục vụ hết lòng vì người bệnh. Không những thế phòng khám còn được trang bị thiết bị máy móc hiện đại phục phụ đắc lực trong việc thăm khám và điều trị bệnh.
 
